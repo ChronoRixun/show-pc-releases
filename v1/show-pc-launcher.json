@@ -1,10 +1,37 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show-pc-launcher",
- "sequence": 8,
- "generated": "2026-12-12T18:11:06Z",
- "expires": "2026-12-26T18:11:06Z",
+ "sequence": 9,
+ "generated": "2026-12-13T05:41:55Z",
+ "expires": "2026-12-27T05:41:55Z",
  "releases": [
+  {
+   "tag": "v1.9.4",
+   "version": "1.9.4",
+   "prerelease": false,
+   "draft": false,
+   "published": "2026-12-13T05:39:58Z",
+   "assets": [
+    {
+     "name": "launcher.json",
+     "size": 392,
+     "sha256": "15a1cd7480f626dbeace1fb7c6f4e0dc6bb46929d4422da2e59b7e3e78a48925",
+     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.9.4/launcher.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 106,
+     "sha256": "5f63e43a341c5d9d5e8e92f274f1431cd929d50178428ca71cc24d79768250fc",
+     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.9.4/SHA256SUMS.txt"
+    },
+    {
+     "name": "show-pc-1.9.4-win64-native-portable.zip",
+     "size": 203179594,
+     "sha256": "62164dbaf8fa10749380e67e15db96e6b4a085db8fe91896a41c28b0347d0c4f",
+     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.9.4/show-pc-1.9.4-win64-native-portable.zip"
+    }
+   ]
+  },
   {
    "tag": "v1.9.3",
    "version": "1.9.3",
