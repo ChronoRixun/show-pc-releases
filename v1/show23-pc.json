@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show23-pc",
- "sequence": 21,
- "generated": "2026-12-15T06:17:42Z",
- "expires": "2026-12-29T06:17:42Z",
+ "sequence": 22,
+ "generated": "2026-12-15T06:20:15Z",
+ "expires": "2026-12-29T06:20:15Z",
  "releases": [
   {
    "tag": "set-v0.3.0",
@@ -41,6 +41,45 @@
      "size": 20488695,
      "sha256": "094f112a153b410766708ec2d914e2fb75bba60193924a0972095c4f6368f769",
      "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.0/show23-server-0.3.0.zip"
+    }
+   ]
+  },
+  {
+   "tag": "set-v0.3.1-beta.1",
+   "version": "0.3.1-beta.1",
+   "prerelease": true,
+   "draft": false,
+   "published": "2026-12-15T06:19:27Z",
+   "assets": [
+    {
+     "name": "set.json",
+     "size": 842,
+     "sha256": "7bddfbc1381f4b8d4be89c39ccb77b3637710cef71278d8d58fb3497327b8569",
+     "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.1-beta.1/set.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 363,
+     "sha256": "d54a0e9aa5dd3579601635112af40d39e80931e10a3f2b1ccb971ae4e780f26f",
+     "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.1-beta.1/SHA256SUMS.txt"
+    },
+    {
+     "name": "show23-emulator-0.3.1-beta.1.zip",
+     "size": 21403219,
+     "sha256": "ed8e436eef08b418e490890f431f3216ac852b3217b1b5d35dcf10b9c93405ee",
+     "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.1-beta.1/show23-emulator-0.3.1-beta.1.zip"
+    },
+    {
+     "name": "show23-profile-0.2.10.zip",
+     "size": 169,
+     "sha256": "c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420",
+     "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.1-beta.1/show23-profile-0.2.10.zip"
+    },
+    {
+     "name": "show23-server-0.3.1-beta.1.zip",
+     "size": 20494023,
+     "sha256": "7a7a19b27b400b8af24cff15b783289a4cbd341049972a6a5c3a572d7b1a6e05",
+     "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.1-beta.1/show23-server-0.3.1-beta.1.zip"
     }
    ]
   },
