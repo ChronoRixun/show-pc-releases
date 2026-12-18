@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show26-pc",
- "sequence": 29,
- "generated": "2026-12-18T00:51:24Z",
- "expires": "2027-01-01T00:51:24Z",
+ "sequence": 30,
+ "generated": "2026-12-18T05:24:08Z",
+ "expires": "2027-01-01T05:24:08Z",
  "releases": [
   {
    "tag": "v0.1.15-beta.7",
@@ -422,6 +422,12 @@
      "size": 975,
      "sha256": "239aabac163e55e056c7b8a00344300880d6669e5b085b8c59924fe4b777903d",
      "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.14/set.json"
+    },
+    {
+     "name": "show26-licence-notices-0.1.14.zip",
+     "size": 39157,
+     "sha256": "78602793564365da4745a6d4545a05ab531aaa297105b0d3f2752e251fb1838e",
+     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.14/show26-licence-notices-0.1.14.zip"
     },
     {
      "name": "show26-pc-0.1.14.zip",
