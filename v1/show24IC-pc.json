@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "repo": "ChronoRixun/show24IC-pc",
+ "sequence": 1,
+ "generated": "2026-12-19T01:18:00Z",
+ "expires": "2027-01-02T01:18:00Z",
+ "releases": [
+  {
+   "tag": "set-v0.1.0",
+   "version": "0.1.0",
+   "prerelease": false,
+   "draft": false,
+   "published": "2026-12-19T01:16:12Z",
+   "assets": [
+    {
+     "name": "set.json",
+     "size": 835,
+     "sha256": "0c4a44f0a8719902c2850533208bb9e5ffe9befef230ea250e58a475845ed999",
+     "url": "https://github.com/ChronoRixun/show24IC-pc/releases/download/set-v0.1.0/set.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 360,
+     "sha256": "060bd0e8b411de3627e11c6896e22c9ac3da65b49142055fd0510388d205dce8",
+     "url": "https://github.com/ChronoRixun/show24IC-pc/releases/download/set-v0.1.0/SHA256SUMS.txt"
+    },
+    {
+     "name": "show24intl-emulator-0.1.0.zip",
+     "size": 21871114,
+     "sha256": "19c3236d56c85c75f6b0810c6d498d59111c0b43fb38f5f05901a4eea5eae492",
+     "url": "https://github.com/ChronoRixun/show24IC-pc/releases/download/set-v0.1.0/show24intl-emulator-0.1.0.zip"
+    },
+    {
+     "name": "show24intl-profile-0.1.0.zip",
+     "size": 774213,
+     "sha256": "32e00bc9b9b5033d2729572eaa16a011cc1c384c826fecff26200039a0779594",
+     "url": "https://github.com/ChronoRixun/show24IC-pc/releases/download/set-v0.1.0/show24intl-profile-0.1.0.zip"
+    },
+    {
+     "name": "show24intl-server-0.1.0.zip",
+     "size": 19862720,
+     "sha256": "6c6f0147ee5db678e25cb90c437910d2ff1f49c1c6b348212723b84abc6b1c48",
+     "url": "https://github.com/ChronoRixun/show24IC-pc/releases/download/set-v0.1.0/show24intl-server-0.1.0.zip"
+    }
+   ]
+  }
+ ]
+}
