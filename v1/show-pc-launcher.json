@@ -1,10 +1,37 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show-pc-launcher",
- "sequence": 66,
- "generated": "2026-12-22T17:23:33Z",
- "expires": "2027-01-05T17:23:33Z",
+ "sequence": 67,
+ "generated": "2026-12-23T14:00:48Z",
+ "expires": "2027-01-06T14:00:48Z",
  "releases": [
+  {
+   "tag": "v1.9.15",
+   "version": "1.9.15",
+   "prerelease": false,
+   "draft": false,
+   "published": "2026-12-23T14:00:23Z",
+   "assets": [
+    {
+     "name": "launcher.json",
+     "size": 394,
+     "sha256": "02f1257d5866dc718d4ba636ef88d01d32c91dad954ef0d29a1986a0ba11e586",
+     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.9.15/launcher.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 107,
+     "sha256": "ff51beab11a2572b3bec497d46f98cfb7ca95c9ddd7b620b3913104d0168c7af",
+     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.9.15/SHA256SUMS.txt"
+    },
+    {
+     "name": "show-pc-1.9.15-win64-native-portable.zip",
+     "size": 205241188,
+     "sha256": "c0ed9a98711f94d8362bc3fd5411c7498a37668e5ef72237e29e063e32dd505d",
+     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.9.15/show-pc-1.9.15-win64-native-portable.zip"
+    }
+   ]
+  },
   {
    "tag": "v1.9.15-beta.9",
    "version": "1.9.15-beta.9",
@@ -785,33 +812,6 @@
      "size": 202895951,
      "sha256": "3c32b618a51227b6d65a0f938188b783bc877e32d6e57881b44c54d60f61ecb6",
      "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.6.4/show-pc-1.6.4-win64-native-portable.zip"
-    }
-   ]
-  },
-  {
-   "tag": "v1.6.3",
-   "version": "1.6.3",
-   "prerelease": false,
-   "draft": false,
-   "published": "2026-12-06T02:59:42Z",
-   "assets": [
-    {
-     "name": "launcher.json",
-     "size": 392,
-     "sha256": "2adb109bd6d9819aed8af082bea02551c5b204f5be4547c8d00e727420ff7e45",
-     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.6.3/launcher.json"
-    },
-    {
-     "name": "SHA256SUMS.txt",
-     "size": 106,
-     "sha256": "9ff29d6198eef4fe268e56ea593368125d1351c410fa25bfec71ec0eed7a07a4",
-     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.6.3/SHA256SUMS.txt"
-    },
-    {
-     "name": "show-pc-1.6.3-win64-native-portable.zip",
-     "size": 202780293,
-     "sha256": "94d8991022802457888b9171e10886e6fec8128d23608f27a68b7f9eed691f4c",
-     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.6.3/show-pc-1.6.3-win64-native-portable.zip"
     }
    ]
   }
