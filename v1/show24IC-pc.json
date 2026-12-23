@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show24IC-pc",
- "sequence": 25,
- "generated": "2026-12-23T18:02:11Z",
- "expires": "2027-01-06T18:02:11Z",
+ "sequence": 26,
+ "generated": "2026-12-23T18:13:43Z",
+ "expires": "2027-01-06T18:13:43Z",
  "releases": [
   {
    "tag": "set-v0.1.4",
