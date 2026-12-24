@@ -1,10 +1,43 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show-pc-launcher",
- "sequence": 77,
- "generated": "2026-12-24T15:16:20Z",
- "expires": "2027-01-07T15:16:20Z",
+ "sequence": 78,
+ "generated": "2026-12-24T15:41:23Z",
+ "expires": "2027-01-07T15:41:23Z",
  "releases": [
+  {
+   "tag": "v1.9.16-beta.5",
+   "version": "1.9.16-beta.5",
+   "prerelease": true,
+   "draft": false,
+   "published": "2026-12-24T15:40:53Z",
+   "assets": [
+    {
+     "name": "launcher.json",
+     "size": 406,
+     "sha256": "a3b10eca5be6806a6435f1a5de13ede0a20a7438b9fbcbda7df1d9e41971cbf6",
+     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.9.16-beta.5/launcher.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 206,
+     "sha256": "5f1d8bb1d1fe0ad8dd8525eafba433048fe4fd91cc201a1fe6f38ce7e6f23485",
+     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.9.16-beta.5/SHA256SUMS.txt"
+    },
+    {
+     "name": "show-pc-1.9.16-beta.5-win64-native-portable.zip",
+     "size": 205372368,
+     "sha256": "4dfb6005a77784a02369bd140d2290cb1dd677bcc57f96db61aa019d4b09e17d",
+     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.9.16-beta.5/show-pc-1.9.16-beta.5-win64-native-portable.zip"
+    },
+    {
+     "name": "show-pc-1.9.16-beta.5.zip",
+     "size": 205340308,
+     "sha256": "8f41c76cda78c8d9e59a78e67992018a94d824e5d51b133b5990aabc75a20d38",
+     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.9.16-beta.5/show-pc-1.9.16-beta.5.zip"
+    }
+   ]
+  },
   {
    "tag": "v1.9.16-beta.3",
    "version": "1.9.16-beta.3",
@@ -791,33 +824,6 @@
      "size": 202983677,
      "sha256": "358a0876f2fe2761130a616f852079ba3f88f6abba4fb4f7b7958bc657782801",
      "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.8.0/show-pc-1.8.0-win64-native-portable.zip"
-    }
-   ]
-  },
-  {
-   "tag": "v1.7.0",
-   "version": "1.7.0",
-   "prerelease": false,
-   "draft": false,
-   "published": "2026-12-07T21:28:55Z",
-   "assets": [
-    {
-     "name": "launcher.json",
-     "size": 392,
-     "sha256": "7192d92d0f2df8b480db5fbd45fa093a21c17789d9819dd02d94df6f293d5f0d",
-     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.7.0/launcher.json"
-    },
-    {
-     "name": "SHA256SUMS.txt",
-     "size": 106,
-     "sha256": "58c3dc63483b60ab23d575926851d1d162ffa357f9516b3ae1be55294922c344",
-     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.7.0/SHA256SUMS.txt"
-    },
-    {
-     "name": "show-pc-1.7.0-win64-native-portable.zip",
-     "size": 202940287,
-     "sha256": "c74fc32e7bc83e37b398a5b9cf1ac2354879139ac791b2ade40f8cef1f014396",
-     "url": "https://github.com/ChronoRixun/show-pc-launcher/releases/download/v1.7.0/show-pc-1.7.0-win64-native-portable.zip"
     }
    ]
   }
