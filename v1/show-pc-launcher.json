@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show-pc-launcher",
- "sequence": 84,
- "generated": "2026-12-25T19:10:55Z",
- "expires": "2027-01-08T19:10:55Z",
+ "sequence": 85,
+ "generated": "2026-12-25T20:50:27Z",
+ "expires": "2027-01-08T20:50:27Z",
  "releases": [
   {
    "tag": "v1.9.16-beta.6",

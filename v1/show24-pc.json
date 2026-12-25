@@ -1,10 +1,88 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show24-pc",
- "sequence": 78,
- "generated": "2026-12-25T19:11:43Z",
- "expires": "2027-01-08T19:11:43Z",
+ "sequence": 79,
+ "generated": "2026-12-25T20:51:20Z",
+ "expires": "2027-01-08T20:51:20Z",
  "releases": [
+  {
+   "tag": "set-v0.1.9-beta.1",
+   "version": "0.1.9-beta.1",
+   "prerelease": true,
+   "draft": false,
+   "published": "2026-12-25T20:49:16Z",
+   "assets": [
+    {
+     "name": "set.json",
+     "size": 933,
+     "sha256": "c445bc3acd77cd70a26b84fa5d0767b228b5b20f047606a5ac68ac420f21d52d",
+     "url": "https://github.com/ChronoRixun/show24-pc/releases/download/set-v0.1.9-beta.1/set.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 362,
+     "sha256": "227249b54944ad8b4000fc52cf8bb26f297e561b7a47710f500dec6bbbb18614",
+     "url": "https://github.com/ChronoRixun/show24-pc/releases/download/set-v0.1.9-beta.1/SHA256SUMS.txt"
+    },
+    {
+     "name": "show24-emulator-0.1.9-beta.1.zip",
+     "size": 21885128,
+     "sha256": "b4d872ce770f9bea8d3eedd882c692618fc98cc88f613a86a6a5e6c66feefb48",
+     "url": "https://github.com/ChronoRixun/show24-pc/releases/download/set-v0.1.9-beta.1/show24-emulator-0.1.9-beta.1.zip"
+    },
+    {
+     "name": "show24-profile-0.1.0.zip",
+     "size": 169,
+     "sha256": "c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420",
+     "url": "https://github.com/ChronoRixun/show24-pc/releases/download/set-v0.1.9-beta.1/show24-profile-0.1.0.zip"
+    },
+    {
+     "name": "show24-server-0.1.9-beta.1.zip",
+     "size": 19871538,
+     "sha256": "f0804e07bd2452725aaa391343192d7f181fdc34463732f728457cae27f4e8f0",
+     "url": "https://github.com/ChronoRixun/show24-pc/releases/download/set-v0.1.9-beta.1/show24-server-0.1.9-beta.1.zip"
+    }
+   ]
+  },
+  {
+   "tag": "set-v0.1.8",
+   "version": "0.1.8",
+   "prerelease": false,
+   "draft": false,
+   "published": "2026-12-25T20:49:18Z",
+   "assets": [
+    {
+     "name": "set.json",
+     "size": 888,
+     "sha256": "44916dcf5ab0537fce78be95d72aff8e70bef9bd0226fef812c8de4847b701cc",
+     "url": "https://github.com/ChronoRixun/show24-pc/releases/download/set-v0.1.8/set.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 364,
+     "sha256": "f024aa65d54e884018aa2d7fe61554eb0ae22e6ef793525ac611b01eba19e912",
+     "url": "https://github.com/ChronoRixun/show24-pc/releases/download/set-v0.1.8/SHA256SUMS.txt"
+    },
+    {
+     "name": "show24-emulator-0.1.8-beta.10.zip",
+     "size": 21883611,
+     "sha256": "b3b7d4ddc37472d3fb1fb72a666b8f4d0928d8ac76fca4726e0ef87f39b19673",
+     "url": "https://github.com/ChronoRixun/show24-pc/releases/download/set-v0.1.8/show24-emulator-0.1.8-beta.10.zip"
+    },
+    {
+     "name": "show24-profile-0.1.0.zip",
+     "size": 169,
+     "sha256": "c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420",
+     "url": "https://github.com/ChronoRixun/show24-pc/releases/download/set-v0.1.8/show24-profile-0.1.0.zip"
+    },
+    {
+     "name": "show24-server-0.1.8-beta.10.zip",
+     "size": 19871016,
+     "sha256": "1f3d244d661667fd15c40b63fa04680bd466ef9bbe0c885be70788d0f011d211",
+     "url": "https://github.com/ChronoRixun/show24-pc/releases/download/set-v0.1.8/show24-server-0.1.8-beta.10.zip"
+    }
+   ]
+  },
   {
    "tag": "set-v0.1.8-beta.10",
    "version": "0.1.8-beta.10",
