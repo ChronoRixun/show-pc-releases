@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show22-pc",
- "sequence": 44,
- "generated": "2026-12-25T07:12:41Z",
- "expires": "2027-01-08T07:12:41Z",
+ "sequence": 45,
+ "generated": "2026-12-25T18:54:01Z",
+ "expires": "2027-01-08T18:54:01Z",
  "releases": [
+  {
+   "tag": "set-v0.1.2",
+   "version": "0.1.2",
+   "prerelease": false,
+   "draft": false,
+   "published": "2026-12-25T18:51:48Z",
+   "assets": [
+    {
+     "name": "set.json",
+     "size": 809,
+     "sha256": "a3e4ea102e301d487af6b75e22a29571f804a85bf2ed14d2611135083561f281",
+     "url": "https://github.com/ChronoRixun/show22-pc/releases/download/set-v0.1.2/set.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 348,
+     "sha256": "09f355220010f86d4f08ffa5c045cdb39a57e26d080b2c0deef347921385d844",
+     "url": "https://github.com/ChronoRixun/show22-pc/releases/download/set-v0.1.2/SHA256SUMS.txt"
+    },
+    {
+     "name": "show22-emulator-0.1.2.zip",
+     "size": 22449300,
+     "sha256": "1a836c92e60f8ca9cc8e2fc38889304c4b569587c5d29956271ea6e95fce35dd",
+     "url": "https://github.com/ChronoRixun/show22-pc/releases/download/set-v0.1.2/show22-emulator-0.1.2.zip"
+    },
+    {
+     "name": "show22-profile-0.1.0.zip",
+     "size": 169,
+     "sha256": "c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420",
+     "url": "https://github.com/ChronoRixun/show22-pc/releases/download/set-v0.1.2/show22-profile-0.1.0.zip"
+    },
+    {
+     "name": "show22-server-0.1.0.zip",
+     "size": 13851556,
+     "sha256": "ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e",
+     "url": "https://github.com/ChronoRixun/show22-pc/releases/download/set-v0.1.2/show22-server-0.1.0.zip"
+    }
+   ]
+  },
   {
    "tag": "set-v0.1.1",
    "version": "0.1.1",

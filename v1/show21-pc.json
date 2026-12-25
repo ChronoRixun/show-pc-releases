@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show21-pc",
- "sequence": 44,
- "generated": "2026-12-25T07:12:39Z",
- "expires": "2027-01-08T07:12:39Z",
+ "sequence": 45,
+ "generated": "2026-12-25T18:53:58Z",
+ "expires": "2027-01-08T18:53:58Z",
  "releases": [
+  {
+   "tag": "set-v0.1.2",
+   "version": "0.1.2",
+   "prerelease": false,
+   "draft": false,
+   "published": "2026-12-25T18:52:29Z",
+   "assets": [
+    {
+     "name": "set.json",
+     "size": 809,
+     "sha256": "768a87b59bb17fa1a4166d251edeed526067070b2684bc721ec556766a4c19fc",
+     "url": "https://github.com/ChronoRixun/show21-pc/releases/download/set-v0.1.2/set.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 348,
+     "sha256": "8b732719357c5d61602c8731a7ae3e6ae61ae81fde71b50f075c4c4362c1c9ed",
+     "url": "https://github.com/ChronoRixun/show21-pc/releases/download/set-v0.1.2/SHA256SUMS.txt"
+    },
+    {
+     "name": "show21-emulator-0.1.2.zip",
+     "size": 22448334,
+     "sha256": "d6275ed29ea5b604f59465e00d3583ea123d407bc56c963f8f8d6d9ba68c7a21",
+     "url": "https://github.com/ChronoRixun/show21-pc/releases/download/set-v0.1.2/show21-emulator-0.1.2.zip"
+    },
+    {
+     "name": "show21-profile-0.1.0.zip",
+     "size": 169,
+     "sha256": "c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420",
+     "url": "https://github.com/ChronoRixun/show21-pc/releases/download/set-v0.1.2/show21-profile-0.1.0.zip"
+    },
+    {
+     "name": "show21-server-0.1.0.zip",
+     "size": 13851556,
+     "sha256": "ce64785a811e5e9ddcd5bc606c83047c52cd794e44c39f6fd9fcbc9031757d6e",
+     "url": "https://github.com/ChronoRixun/show21-pc/releases/download/set-v0.1.2/show21-server-0.1.0.zip"
+    }
+   ]
+  },
   {
    "tag": "set-v0.1.1",
    "version": "0.1.1",
