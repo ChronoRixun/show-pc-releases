@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show20-pc",
- "sequence": 95,
- "generated": "2026-12-28T17:05:56Z",
- "expires": "2027-01-11T17:05:56Z",
+ "sequence": 96,
+ "generated": "2026-12-28T17:18:04Z",
+ "expires": "2027-01-11T17:18:04Z",
  "releases": [
+  {
+   "tag": "set-v0.1.6-beta.2",
+   "version": "0.1.6-beta.2",
+   "prerelease": true,
+   "draft": false,
+   "published": "2026-12-28T17:12:15Z",
+   "assets": [
+    {
+     "name": "set.json",
+     "size": 890,
+     "sha256": "8c9c489b0982639d18c1076bf1fd721f4df50e43fef1eb62a622355b392e656e",
+     "url": "https://github.com/ChronoRixun/show20-pc/releases/download/set-v0.1.6-beta.2/set.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 362,
+     "sha256": "4d705fd3abdda9e825a056aae7534de15abaa2d8e118e0d32f766b66287cca36",
+     "url": "https://github.com/ChronoRixun/show20-pc/releases/download/set-v0.1.6-beta.2/SHA256SUMS.txt"
+    },
+    {
+     "name": "show20-emulator-0.1.6-beta.2.zip",
+     "size": 21842403,
+     "sha256": "807511a455044f20027a945fe6a654629796e7f532de6a1cf2c1ad8e7b221cb3",
+     "url": "https://github.com/ChronoRixun/show20-pc/releases/download/set-v0.1.6-beta.2/show20-emulator-0.1.6-beta.2.zip"
+    },
+    {
+     "name": "show20-profile-0.1.0.zip",
+     "size": 169,
+     "sha256": "c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420",
+     "url": "https://github.com/ChronoRixun/show20-pc/releases/download/set-v0.1.6-beta.2/show20-profile-0.1.0.zip"
+    },
+    {
+     "name": "show20-server-0.1.6-beta.2.zip",
+     "size": 13862752,
+     "sha256": "cb6268c5823437a3ab41225f48ac476d901b8f721ea2c3e1effc7b05ade82eea",
+     "url": "https://github.com/ChronoRixun/show20-pc/releases/download/set-v0.1.6-beta.2/show20-server-0.1.6-beta.2.zip"
+    }
+   ]
+  },
   {
    "tag": "set-v0.1.6-beta.1",
    "version": "0.1.6-beta.1",
