@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "kind": "show-pc-outside-games",
+ "sequence": 1,
+ "generated": "2026-12-28T06:36:32Z",
+ "expires": "2027-01-11T06:36:32Z",
+ "games": [
+  {
+   "game": "fixture1",
+   "repo": "example-owner/example-game",
+   "offered": true,
+   "releases": [
+    {
+     "tag": "0.0.2",
+     "version": "0.0.2",
+     "name": "Example-0.0.2-win64.zip",
+     "size": 1000,
+     "sha256": "cbe3535f589345547274a234f4692791149419677a67737b6e17f371b63fdded",
+     "min_launcher": "1.0.0"
+    },
+    {
+     "tag": "0.0.1",
+     "version": "0.0.1",
+     "name": "Example-0.0.1-win64.zip",
+     "size": 1000,
+     "sha256": "6b13789e43e5485634533de16a65d8ba9d34c4c9758588b665805435f80eb115",
+     "min_launcher": "1.0.0"
+    }
+   ],
+   "withdrawn": []
+  }
+ ]
+}
