@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "kind": "show-pc-outside-games",
+ "sequence": 2,
+ "generated": "2026-12-28T18:14:57Z",
+ "expires": "2027-01-11T18:14:57Z",
+ "games": [
+  {
+   "game": "show15",
+   "repo": "kelvin-quida/mlb-15-recomp",
+   "offered": true,
+   "releases": [
+    {
+     "tag": "0.9.2",
+     "version": "0.9.2",
+     "name": "MLB15Recomp-0.9.2-win64.zip",
+     "size": 71868051,
+     "sha256": "f3a5598020317453c7efcc58642f0248dc065c04732447d39b1c5378a4c6bffd",
+     "min_launcher": "1.9.15",
+     "needs": [
+      "avx2",
+      "fma",
+      "directx12"
+     ],
+     "server": {
+      "program": "server/python/python.exe",
+      "arguments": [
+       "-B",
+       "{program}/server/server.py",
+       "--port",
+       "{port}",
+       "--fls-port",
+       "{port2}",
+       "--profile",
+       "player",
+       "--profile-dir",
+       "{progress}",
+       "--roster-source",
+       "{content}",
+       "--services-xml",
+       "{content}/services.xml"
+      ],
+      "ready": "/health",
+      "game_arguments": [
+       "--online",
+       "--server-port={port}"
+      ],
+      "content": [
+       "live_roster.zip",
+       "item_data.xml",
+       "services.xml"
+      ],
+      "from_folder": [
+       "-B",
+       "{program}/server/extract_disc_assets.py",
+       "--dump",
+       "{game}",
+       "--out",
+       "{content}"
+      ],
+      "from_image": [
+       "-B",
+       "{read_image}",
+       "{game}",
+       "{content}"
+      ]
+     },
+     "copies_data": false
+    }
+   ],
+   "withdrawn": []
+  }
+ ]
+}
