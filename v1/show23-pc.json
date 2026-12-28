@@ -1,10 +1,49 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show23-pc",
- "sequence": 91,
- "generated": "2026-12-28T06:21:27Z",
- "expires": "2027-01-11T06:21:27Z",
+ "sequence": 92,
+ "generated": "2026-12-28T17:06:30Z",
+ "expires": "2027-01-11T17:06:30Z",
  "releases": [
+  {
+   "tag": "set-v0.3.2-beta.3",
+   "version": "0.3.2-beta.3",
+   "prerelease": true,
+   "draft": false,
+   "published": "2026-12-28T17:02:29Z",
+   "assets": [
+    {
+     "name": "set.json",
+     "size": 885,
+     "sha256": "74e488de1f960b3e64a54bacaf24629fc82446bce80d7e58fe6fc1b1a9931f91",
+     "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.2-beta.3/set.json"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 363,
+     "sha256": "3c36ba6b61073630ecc6a6bfcb93c6a9d0542c9a7092c87f61703a164fca93c1",
+     "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.2-beta.3/SHA256SUMS.txt"
+    },
+    {
+     "name": "show23-emulator-0.3.2-beta.3.zip",
+     "size": 21433573,
+     "sha256": "19bfab95336022923a477248f24a9b37e93eeaf47f7ac57ac146f6fd656418cc",
+     "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.2-beta.3/show23-emulator-0.3.2-beta.3.zip"
+    },
+    {
+     "name": "show23-profile-0.2.10.zip",
+     "size": 169,
+     "sha256": "c92c4bedd9c0744ffdb51669da11f8bb71800d048c857c11f3e078f7afa69420",
+     "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.2-beta.3/show23-profile-0.2.10.zip"
+    },
+    {
+     "name": "show23-server-0.3.2-beta.3.zip",
+     "size": 20048470,
+     "sha256": "95758b0f3c8d1da05902155b80e9585bf25a3f7b44fa3eab783533e37694e43d",
+     "url": "https://github.com/ChronoRixun/show23-pc/releases/download/set-v0.3.2-beta.3/show23-server-0.3.2-beta.3.zip"
+    }
+   ]
+  },
   {
    "tag": "set-v0.3.2-beta.2",
    "version": "0.3.2-beta.2",
