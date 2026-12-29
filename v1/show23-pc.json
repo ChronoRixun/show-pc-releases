@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show23-pc",
- "sequence": 97,
- "generated": "2026-12-29T00:37:52Z",
- "expires": "2027-01-12T00:37:52Z",
+ "sequence": 98,
+ "generated": "2026-12-29T17:51:46Z",
+ "expires": "2027-01-12T17:51:46Z",
  "releases": [
   {
    "tag": "set-v0.3.2-beta.4",
