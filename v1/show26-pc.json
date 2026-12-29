@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "repo": "ChronoRixun/show26-pc",
- "sequence": 97,
- "generated": "2026-12-29T21:15:13Z",
- "expires": "2027-01-12T21:15:13Z",
+ "sequence": 98,
+ "generated": "2026-12-29T21:29:42Z",
+ "expires": "2027-01-12T21:29:42Z",
  "releases": [
   {
    "tag": "v0.1.18",
@@ -65,6 +65,69 @@
      "size": 883479,
      "sha256": "b96c621e46ef5af271517ab0b209b7c97d59c4820075e34de32f1a850b86ac12",
      "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.18/show26-tools-0.1.18.zip"
+    }
+   ]
+  },
+  {
+   "tag": "v0.1.19-beta.3",
+   "version": "0.1.19-beta.3",
+   "prerelease": true,
+   "draft": false,
+   "published": "2026-12-29T21:21:20Z",
+   "assets": [
+    {
+     "name": "set.json",
+     "size": 1248,
+     "sha256": "3f298c0aa04dead63da70c3c4e107bd89a27226a1b223fa20f122957e9d96d81",
+     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.19-beta.3/set.json"
+    },
+    {
+     "name": "show26-content-0.1.15-beta.7.zip",
+     "size": 30713,
+     "sha256": "112fea369cb343af5c6d6d16f3e636f3d6f557706959bb077bf52651bad09dfb",
+     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.19-beta.3/show26-content-0.1.15-beta.7.zip"
+    },
+    {
+     "name": "show26-pc-0.1.19-beta.3.zip",
+     "size": 530404731,
+     "sha256": "c6910800093850e066dbf9532c9353568ce7c70b3a0288b33849b3a74dd04cc2",
+     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.19-beta.3/show26-pc-0.1.19-beta.3.zip"
+    },
+    {
+     "name": "show26-python-0.1.7.zip",
+     "size": 20007335,
+     "sha256": "c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0",
+     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.19-beta.3/show26-python-0.1.7.zip"
+    },
+    {
+     "name": "show26-runtime-0.1.19-beta.3.zip",
+     "size": 187792795,
+     "sha256": "d27cb765dfae044b986e00289f7d4114b253c86d34f1327cf5b0c2517649d6f9",
+     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.19-beta.3/show26-runtime-0.1.19-beta.3.zip"
+    },
+    {
+     "name": "show26-server-0.1.19-beta.3.zip",
+     "size": 331710,
+     "sha256": "7a3f74e98a207fb6bafc6db295eadc159a414f78a3f0249f33c129022aa1fee3",
+     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.19-beta.3/show26-server-0.1.19-beta.3.zip"
+    },
+    {
+     "name": "show26-set.json",
+     "size": 283,
+     "sha256": "3c0c2a64ad1b90f3549a360edf433c57a801b0a7f1fe8fa04b7ab5ab26e21528",
+     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.19-beta.3/show26-set.json"
+    },
+    {
+     "name": "show26-source-0.1.19-beta.3.zip",
+     "size": 321319546,
+     "sha256": "bbad9d7e99a45f03a5b707e34781832ce583157eb2443c58462a3ef3130d38f9",
+     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.19-beta.3/show26-source-0.1.19-beta.3.zip"
+    },
+    {
+     "name": "show26-tools-0.1.19-beta.3.zip",
+     "size": 888799,
+     "sha256": "dc528750d254100e951662cca2b2d1bf041626ccc452ff78e0a8fb8e2af727e3",
+     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.19-beta.3/show26-tools-0.1.19-beta.3.zip"
     }
    ]
   },
@@ -1763,63 +1826,6 @@
      "size": 833073,
      "sha256": "ebde12c8d1276ea97ca3e4b473d11afc12ebcbde5c923466f8ee096f8d96ddfd",
      "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.12/show26-tools-0.1.12.zip"
-    }
-   ]
-  },
-  {
-   "tag": "v0.1.11",
-   "version": "0.1.11",
-   "prerelease": false,
-   "draft": false,
-   "published": "2026-12-06T00:47:17Z",
-   "assets": [
-    {
-     "name": "set.json",
-     "size": 975,
-     "sha256": "b52be18f5a0f5d090a6786b3b8746ce6830dad563696e72fe569d8cd5ecd79ff",
-     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.11/set.json"
-    },
-    {
-     "name": "show26-pc-0.1.11.zip",
-     "size": 528522788,
-     "sha256": "06ef2175995b7ed2567fe1ca91e3dbb6bb911d145ee7233043d4d1745527ee35",
-     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.11/show26-pc-0.1.11.zip"
-    },
-    {
-     "name": "show26-python-0.1.7.zip",
-     "size": 20007335,
-     "sha256": "c2da7b4abbc9943dc4095e4fdbcde13a41168d808cd100c4d9e85d1759ab26c0",
-     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.11/show26-python-0.1.7.zip"
-    },
-    {
-     "name": "show26-runtime-0.1.11.zip",
-     "size": 186751331,
-     "sha256": "467902d6bf29ecf9a124e4f155154993dfea312087d9a8da0f33e276a827fe2c",
-     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.11/show26-runtime-0.1.11.zip"
-    },
-    {
-     "name": "show26-server-0.1.10.zip",
-     "size": 215142,
-     "sha256": "ca5991bc86f187d9cfad0c376d2bf2de74e379b123568657f8b23a43173bd6f5",
-     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.11/show26-server-0.1.10.zip"
-    },
-    {
-     "name": "show26-set.json",
-     "size": 271,
-     "sha256": "43fc24d5d1546acaf85e83e8fc14c47eaa466f25f6011c5f9fe50fb72f22a807",
-     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.11/show26-set.json"
-    },
-    {
-     "name": "show26-source-0.1.11.zip",
-     "size": 320683126,
-     "sha256": "7989e619c522bac13daa08af083957ae32ac3c5dc0faf90532280b4f853a62ac",
-     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.11/show26-source-0.1.11.zip"
-    },
-    {
-     "name": "show26-tools-0.1.11.zip",
-     "size": 831020,
-     "sha256": "259f4e53a69c0a16bc2e0076e442957d96ab9ec23c2a68b72119074e35707c11",
-     "url": "https://github.com/ChronoRixun/show26-pc/releases/download/v0.1.11/show26-tools-0.1.11.zip"
     }
    ]
   }
